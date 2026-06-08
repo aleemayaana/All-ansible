@@ -1,0 +1,5 @@
+---
+# Implementation tasks for 18-container-registry
+- name: Execute main implementation
+  ansible.builtin.debug:
+    msg: "Running implementation for 18-container-registry"

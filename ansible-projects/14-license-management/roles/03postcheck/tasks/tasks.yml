@@ -1,0 +1,5 @@
+---
+# Postcheck tasks for 14-license-management
+- name: Verify implementation success
+  ansible.builtin.debug:
+    msg: "Running postchecks for 14-license-management"

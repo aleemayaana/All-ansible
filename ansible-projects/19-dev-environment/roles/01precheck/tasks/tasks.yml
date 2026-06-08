@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 19-dev-environment
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 19-dev-environment"
+
+- name: Check connectivity
+  ansible.builtin.ping:

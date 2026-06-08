@@ -1,0 +1,5 @@
+---
+# Postcheck tasks for 11-multi-tier-app
+- name: Verify implementation success
+  ansible.builtin.debug:
+    msg: "Running postchecks for 11-multi-tier-app"

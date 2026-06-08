@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 08-system-metrics
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 08-system-metrics"
+
+- name: Check connectivity
+  ansible.builtin.ping:

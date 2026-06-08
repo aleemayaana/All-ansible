@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 17-kubernetes-cluster
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 17-kubernetes-cluster"
+
+- name: Check connectivity
+  ansible.builtin.ping:

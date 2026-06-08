@@ -1,0 +1,5 @@
+---
+# Implementation tasks for 07-monitoring-stack
+- name: Execute main implementation
+  ansible.builtin.debug:
+    msg: "Running implementation for 07-monitoring-stack"

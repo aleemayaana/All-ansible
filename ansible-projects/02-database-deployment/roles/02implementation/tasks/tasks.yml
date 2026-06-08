@@ -1,0 +1,5 @@
+---
+# Implementation tasks for 02-database-deployment
+- name: Execute main implementation
+  ansible.builtin.debug:
+    msg: "Running implementation for 02-database-deployment"

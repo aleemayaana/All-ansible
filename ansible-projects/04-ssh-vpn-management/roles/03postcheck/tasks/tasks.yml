@@ -1,0 +1,5 @@
+---
+# Postcheck tasks for 04-ssh-vpn-management
+- name: Verify implementation success
+  ansible.builtin.debug:
+    msg: "Running postchecks for 04-ssh-vpn-management"

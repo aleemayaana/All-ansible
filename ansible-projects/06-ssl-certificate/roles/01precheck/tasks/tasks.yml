@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 06-ssl-certificate
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 06-ssl-certificate"
+
+- name: Check connectivity
+  ansible.builtin.ping:

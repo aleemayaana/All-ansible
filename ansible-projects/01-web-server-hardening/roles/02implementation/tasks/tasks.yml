@@ -1,0 +1,5 @@
+---
+# Implementation tasks for 01-web-server-hardening
+- name: Execute main implementation
+  ansible.builtin.debug:
+    msg: "Running implementation for 01-web-server-hardening"

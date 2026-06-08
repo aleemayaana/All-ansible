@@ -1,0 +1,5 @@
+---
+# Implementation tasks for 16-infrastructure-code
+- name: Execute main implementation
+  ansible.builtin.debug:
+    msg: "Running implementation for 16-infrastructure-code"

@@ -1,0 +1,5 @@
+---
+# Postcheck tasks for 07-monitoring-stack
+- name: Verify implementation success
+  ansible.builtin.debug:
+    msg: "Running postchecks for 07-monitoring-stack"

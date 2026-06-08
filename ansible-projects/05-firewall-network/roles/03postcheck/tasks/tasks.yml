@@ -1,0 +1,5 @@
+---
+# Postcheck tasks for 05-firewall-network
+- name: Verify implementation success
+  ansible.builtin.debug:
+    msg: "Running postchecks for 05-firewall-network"

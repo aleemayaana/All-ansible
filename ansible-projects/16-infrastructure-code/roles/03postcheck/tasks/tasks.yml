@@ -1,0 +1,5 @@
+---
+# Postcheck tasks for 16-infrastructure-code
+- name: Verify implementation success
+  ansible.builtin.debug:
+    msg: "Running postchecks for 16-infrastructure-code"

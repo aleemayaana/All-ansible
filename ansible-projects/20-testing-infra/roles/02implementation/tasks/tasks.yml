@@ -1,0 +1,5 @@
+---
+# Implementation tasks for 20-testing-infra
+- name: Execute main implementation
+  ansible.builtin.debug:
+    msg: "Running implementation for 20-testing-infra"

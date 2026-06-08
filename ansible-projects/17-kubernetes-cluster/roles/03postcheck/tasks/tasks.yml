@@ -1,0 +1,5 @@
+---
+# Postcheck tasks for 17-kubernetes-cluster
+- name: Verify implementation success
+  ansible.builtin.debug:
+    msg: "Running postchecks for 17-kubernetes-cluster"

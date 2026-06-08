@@ -1,0 +1,5 @@
+---
+# Postcheck tasks for 06-ssl-certificate
+- name: Verify implementation success
+  ansible.builtin.debug:
+    msg: "Running postchecks for 06-ssl-certificate"

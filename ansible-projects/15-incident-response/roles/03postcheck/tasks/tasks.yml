@@ -1,0 +1,5 @@
+---
+# Postcheck tasks for 15-incident-response
+- name: Verify implementation success
+  ansible.builtin.debug:
+    msg: "Running postchecks for 15-incident-response"

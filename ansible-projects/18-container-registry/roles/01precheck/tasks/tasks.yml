@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 18-container-registry
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 18-container-registry"
+
+- name: Check connectivity
+  ansible.builtin.ping:

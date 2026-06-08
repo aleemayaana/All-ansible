@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 07-monitoring-stack
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 07-monitoring-stack"
+
+- name: Check connectivity
+  ansible.builtin.ping:

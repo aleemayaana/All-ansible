@@ -1,0 +1,5 @@
+---
+# Implementation tasks for 14-license-management
+- name: Execute main implementation
+  ansible.builtin.debug:
+    msg: "Running implementation for 14-license-management"

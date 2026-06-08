@@ -1,0 +1,5 @@
+---
+# Postcheck tasks for 02-database-deployment
+- name: Verify implementation success
+  ansible.builtin.debug:
+    msg: "Running postchecks for 02-database-deployment"

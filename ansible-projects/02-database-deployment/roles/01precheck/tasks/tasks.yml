@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 02-database-deployment
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 02-database-deployment"
+
+- name: Check connectivity
+  ansible.builtin.ping:

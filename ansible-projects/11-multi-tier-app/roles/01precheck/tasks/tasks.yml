@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 11-multi-tier-app
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 11-multi-tier-app"
+
+- name: Check connectivity
+  ansible.builtin.ping:

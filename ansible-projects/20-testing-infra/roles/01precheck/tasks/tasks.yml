@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 20-testing-infra
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 20-testing-infra"
+
+- name: Check connectivity
+  ansible.builtin.ping:

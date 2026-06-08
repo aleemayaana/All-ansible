@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 03-docker-orchestration
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 03-docker-orchestration"
+
+- name: Check connectivity
+  ansible.builtin.ping:

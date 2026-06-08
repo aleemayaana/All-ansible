@@ -1,0 +1,5 @@
+---
+# Implementation tasks for 15-incident-response
+- name: Execute main implementation
+  ansible.builtin.debug:
+    msg: "Running implementation for 15-incident-response"

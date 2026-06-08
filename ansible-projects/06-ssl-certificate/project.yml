@@ -1,0 +1,8 @@
+---
+- name: 06-ssl-certificate
+  hosts: all
+  gather_facts: true
+  roles:
+    - role: 01precheck
+    - role: 02implementation
+    - role: 03postcheck

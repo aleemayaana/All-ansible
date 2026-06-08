@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 04-ssh-vpn-management
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 04-ssh-vpn-management"
+
+- name: Check connectivity
+  ansible.builtin.ping:

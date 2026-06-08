@@ -1,0 +1,5 @@
+---
+# Implementation tasks for 19-dev-environment
+- name: Execute main implementation
+  ansible.builtin.debug:
+    msg: "Running implementation for 19-dev-environment"

@@ -1,0 +1,5 @@
+---
+# Implementation tasks for 12-cicd-pipeline
+- name: Execute main implementation
+  ansible.builtin.debug:
+    msg: "Running implementation for 12-cicd-pipeline"

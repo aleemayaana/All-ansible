@@ -1,0 +1,8 @@
+---
+# Precheck tasks for 01-web-server-hardening
+- name: Verify prerequisites
+  ansible.builtin.debug:
+    msg: "Running prechecks for 01-web-server-hardening"
+
+- name: Check connectivity
+  ansible.builtin.ping:
